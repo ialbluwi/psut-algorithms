@@ -50,7 +50,7 @@ Princess Sumaya University for Technology<br>
                                    [[interview-prep](interview-prep/backtracking.md)]
                                    [optional-material]
 
-> * **Dynamic Programming**          
+* **Dynamic Programming**          
     * Introduction                 [[slides](https://drive.google.com/file/d/1up8z0O4oEByYWus2GFa1QXDu-jLJC34y)]
     * 0-1 Knapsack                 [[slides](https://drive.google.com/file/d/1-NKjzeUQU27CkL9dP-haROCWJZGykTIZ)]
     * Weighted Activity Selection  [[notes](https://drive.google.com/file/d/1yeQSte5L4nd3-15CwUy3BmP9-xiSN44u)]
