@@ -49,16 +49,17 @@ Princess Sumaya University for Technology<br>
                                    [[slides](https://drive.google.com/file/d/1kjeXRczTEMWeSf5rk7YHE9qEVgpOUF34)]
                                    [[interview-prep](interview-prep/backtracking.md)]
                                    [optional-material]
-  
-> **_NOTE:_**  The material below this line is still under construction.
 
-* **Recurrence Equations**         
-    * Introduction                 [[notes](notes/recurrences-intro.md)]
-    * Recursion Tree Method        [[notes + exercises](https://drive.google.com/file/d/1qINRUccEHHfntMtGQH_AYeuF0PbMCAPB/view?usp=drive_link)][[solutions](https://drive.google.com/file/d/1ZayyGlh_GYi9zZsICty3Espb3Tqnbi28/view?usp=sharing)]
-    * Master Method                [[slides](https://drive.google.com/file/d/1Lxfk8k8vkqoouynU3-bNOYixwqsuxUdo)]
-                                   [[exercises](https://drive.google.com/file/d/1TyRuBx9PB5BQq_GAV-4NjekKuA8SNc1l)]
-                                   [[optional-material](optional-material/master.md)]
-    * ~~Iterative Substitution       [[notes](https://drive.google.com/file/d/11kRyPVPOfNPfwD39njN9P5Yh1ah0hZWF)]~~
+> * **Dynamic Programming**          
+    * Introduction                 [[slides](https://drive.google.com/file/d/1up8z0O4oEByYWus2GFa1QXDu-jLJC34y)]
+    * 0-1 Knapsack                 [[slides](https://drive.google.com/file/d/1-NKjzeUQU27CkL9dP-haROCWJZGykTIZ)]
+    * Weighted Activity Selection  [[notes](https://drive.google.com/file/d/1yeQSte5L4nd3-15CwUy3BmP9-xiSN44u)]
+                                   [[slides (long)](https://drive.google.com/file/d/1oeMWP7R5YBcx1n49nge7erMK07uzZ7Nw/)]
+                                   [[slides (short)](https://drive.google.com/file/d/1LnliZm8EnnSIoISZPpriZM74wG91KKhg/)]
+    * Longest Common Subsequence   [[notes](https://drive.google.com/file/d/1llVSTBTNT1Q8L2YDL3WJEZ_gCD-4tKJb)]
+    * [[exercises](https://docs.google.com/document/d/1OgZW-Mtdydh8yaqPJm1TlZJz2te7eGJ29qA6JXgthQc)]
+    <!-- * [interview-prep] -->
+    * [optional-material]
 
 * **Divide & Conquer**             
     * Introduction + Merge Sort    [[slides](https://drive.google.com/file/d/1o13dQkmnxCxddsf13W4X419AHYa4wvKy)]
@@ -70,18 +71,13 @@ Princess Sumaya University for Technology<br>
     <!-- * [[interview-prep](interview-prep/divide-conquer.md)] -->
     * [[optional-material](optional-material/divide-conquer.md)]
 
-* **Dynamic Programming**          
-    * Introduction                 [[slides](https://drive.google.com/file/d/1up8z0O4oEByYWus2GFa1QXDu-jLJC34y)]
-    * 0-1 Knapsack                 [[slides](https://drive.google.com/file/d/1-NKjzeUQU27CkL9dP-haROCWJZGykTIZ)]
-    * Weighted Activity Selection  [[notes](https://drive.google.com/file/d/1yeQSte5L4nd3-15CwUy3BmP9-xiSN44u)]
-                                   [[slides (long)](https://drive.google.com/file/d/1oeMWP7R5YBcx1n49nge7erMK07uzZ7Nw/)]
-                                   [[slides (short)](https://drive.google.com/file/d/1LnliZm8EnnSIoISZPpriZM74wG91KKhg/)]
-    * Longest Common Subsequence   [[notes](https://drive.google.com/file/d/1llVSTBTNT1Q8L2YDL3WJEZ_gCD-4tKJb)]
-    * [[exercises](https://docs.google.com/document/d/1OgZW-Mtdydh8yaqPJm1TlZJz2te7eGJ29qA6JXgthQc)]
-    <!-- * [interview-prep] -->
-    * [optional-material]
-  
-
+* **Recurrence Equations**         
+    * Introduction                 [[notes](notes/recurrences-intro.md)]
+    * Recursion Tree Method        [[notes + exercises](https://drive.google.com/file/d/1qINRUccEHHfntMtGQH_AYeuF0PbMCAPB/view?usp=drive_link)][[solutions](https://drive.google.com/file/d/1ZayyGlh_GYi9zZsICty3Espb3Tqnbi28/view?usp=sharing)]
+    * Master Method                [[slides](https://drive.google.com/file/d/1Lxfk8k8vkqoouynU3-bNOYixwqsuxUdo)]
+                                   [[exercises](https://drive.google.com/file/d/1TyRuBx9PB5BQq_GAV-4NjekKuA8SNc1l)]
+                                   [[optional-material](optional-material/master.md)]
+    * ~~Iterative Substitution       [[notes](https://drive.google.com/file/d/11kRyPVPOfNPfwD39njN9P5Yh1ah0hZWF)]~~
 
 * **P vs. NP**                     [[slides](https://drive.google.com/file/d/1U2eVLn3eWTvL3sXw9GqxSbQ_bdBaAh_F)]
                                    [[exercises](https://drive.google.com/file/d/1LhomwjcVGhWF9LtYkk-SM9iaZuWEAdVT)]
